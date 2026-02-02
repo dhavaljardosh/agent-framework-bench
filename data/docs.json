@@ -1,0 +1,37 @@
+[
+  {"id":"doc_001","title":"PR Guidelines","text":"Avoid unnecessary rerenders. Use memoization for expensive computations. Prefer stable callbacks; avoid inline objects in props. Use React DevTools Profiler to validate improvements."},
+  {"id":"doc_002","title":"Oncall Runbook","text":"When latency spikes: check recent deploys, then downstream timeouts, then DB pool saturation. Rollback if customer impact is high. Confirm error budget burn."},
+  {"id":"doc_003","title":"Ticket Template","text":"A good ticket includes Summary, Impact, Steps to Reproduce, Expected vs Actual, and Acceptance Criteria. Add links to dashboards and logs."},
+
+  {"id":"doc_004","title":"Frontend Performance Checklist","text":"Measure before/after. Identify rerender sources using React Profiler. Stabilize props (memo, useCallback, useMemo), remove unnecessary context updates, and virtualize long lists."},
+  {"id":"doc_005","title":"API Error Handling Standard","text":"Do not leak internal errors to users. Use typed error objects, add retry only for idempotent calls, and add correlation IDs in logs."},
+  {"id":"doc_006","title":"Incident Response SOP","text":"Triage, mitigate, communicate. Declare severity, assign roles (incident commander, scribe). Provide status updates every 15 minutes until stable."},
+  {"id":"doc_007","title":"Feature Flag Guidelines","text":"All risky launches behind flags. Support gradual rollout. Include kill switch and monitoring. Document owner and rollback plan."},
+  {"id":"doc_008","title":"Caching Strategy","text":"Cache aggressively for read-heavy endpoints. Use TTLs. Avoid caching personalized content unless partitioned by user. Track hit rate."},
+  {"id":"doc_009","title":"Rate Limiting Policy","text":"Protect upstream dependencies. Implement per-client rate limits. Return 429 with Retry-After. Log rate-limit events."},
+  {"id":"doc_010","title":"Security: Secrets Handling","text":"Never commit secrets. Use env vars or secret manager. Rotate keys quarterly. Restrict access and audit usage."},
+
+  {"id":"doc_011","title":"Logging and Observability","text":"Log structured JSON. Always include request_id and user/session identifiers (non-PII). Dashboard golden signals: latency, traffic, errors, saturation."},
+  {"id":"doc_012","title":"SLOs and Error Budgets","text":"Define SLIs and SLO targets. Error budget drives release velocity. If budget burns fast, pause launches and focus on reliability."},
+  {"id":"doc_013","title":"Database Connection Pooling","text":"Pool sizes must match DB capacity. Watch for pool exhaustion. Increase timeouts carefully. Prefer backpressure over unbounded retries."},
+  {"id":"doc_014","title":"Retry and Backoff Guidelines","text":"Use exponential backoff with jitter. Cap retries. Never retry non-idempotent operations. Respect server Retry-After."},
+  {"id":"doc_015","title":"Client-side State Guidelines","text":"Prefer colocated state. Use context sparingly. Avoid global stores for ephemeral UI state. Normalize server state."},
+
+  {"id":"doc_016","title":"Pagination & Infinite Scroll","text":"Use cursor-based pagination for stable ordering. Virtualize lists. Prefetch next page when near end. Avoid N+1 API calls."},
+  {"id":"doc_017","title":"Accessibility Basics","text":"Buttons need accessible names. Inputs need labels. Maintain focus states. Ensure contrast and keyboard navigation works end-to-end."},
+  {"id":"doc_018","title":"CI/CD Pipeline Rules","text":"Keep pipelines fast. Use caching. Fail fast with lint/test. Require code owners for shared modules. Prefer small PRs."},
+  {"id":"doc_019","title":"Release Checklist","text":"Confirm dashboards, alerts, flags, rollback plan. Communicate impact. Verify no breaking schema changes without versioning."},
+  {"id":"doc_020","title":"GraphQL Guidelines","text":"Avoid overfetching. Use persisted queries where possible. Version schema changes carefully. Add field-level instrumentation."},
+
+  {"id":"doc_021","title":"Design Doc Template","text":"Include problem, goals/non-goals, architecture, alternatives, risks, rollout plan, and observability. Add ownership and timeline."},
+  {"id":"doc_022","title":"Auth and Session Handling","text":"Use short-lived access tokens with refresh. Validate scopes server-side. Avoid storing tokens in localStorage if possible."},
+  {"id":"doc_023","title":"UI Error States","text":"Show user-friendly messages. Provide retry option. Never show raw stack traces. Log full error details in telemetry."},
+  {"id":"doc_024","title":"Performance Budget","text":"Set budgets for bundle size and critical route TTI. Track regressions in CI. Avoid heavy libraries unless justified."},
+  {"id":"doc_025","title":"TypeScript Patterns","text":"Prefer discriminated unions for state machines. Avoid any. Create reusable utility types. Keep types close to usage."},
+
+  {"id":"doc_026","title":"Testing Strategy","text":"Unit tests for logic, integration tests for boundaries, e2e for critical flows. Avoid flaky tests. Run tests in CI with retries only for flakes."},
+  {"id":"doc_027","title":"Error Taxonomy","text":"Classify errors: user input, dependency failure, timeout, auth, unexpected. Track frequency and top offenders."},
+  {"id":"doc_028","title":"Platform Tooling Standards","text":"Standardize linting, formatting, and component patterns. Use CI to enforce. Provide migration codemods when changing APIs."},
+  {"id":"doc_029","title":"Service Ownership","text":"Each service has an owner. Document escalation path. Maintain runbooks. Rotate oncall and keep it healthy."},
+  {"id":"doc_030","title":"Postmortem Template","text":"Write what happened, impact, timeline, root cause, contributing factors, and action items. Focus on learning, not blame."}
+]

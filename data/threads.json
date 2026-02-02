@@ -1,0 +1,19 @@
+[
+  {"id":"thr_001","messages":["We saw 500 errors after the 6pm deploy.","Rollback fixed it.","We need a guardrail and an alert."]},
+  {"id":"thr_002","messages":["Users report blank screen on search page.","Only happens on Safari 16.","Looks like a polyfill issue.","Need a hotfix + ticket to add regression test."]},
+  {"id":"thr_003","messages":["Latency up 40% in prod.","DB pool saturation observed.","We should reduce concurrency and add backpressure.","Create a ticket to tune pool + add dashboard."]},
+  {"id":"thr_004","messages":["New feature flag rollout at 5%.","Metrics look good.","Can we ramp to 25%?","Need a checklist confirmation before ramp."]},
+  {"id":"thr_005","messages":["GraphQL errors spiking for one field.","Likely breaking schema change.","We need to revert field change or add versioning.","Create a ticket for schema governance."]},
+
+  {"id":"thr_006","messages":["Bundle size jumped by 300kb after merging analytics SDK.","TTI regression reported.","We should tree-shake or lazy load.","Create ticket for perf budget enforcement."]},
+  {"id":"thr_007","messages":["Support team says call handling tool is slow.","They wait 5–6 seconds per customer lookup.","We need caching or query optimization.","Create a ticket with acceptance criteria and metrics."]},
+  {"id":"thr_008","messages":["CI pipeline time doubled.","Many jobs run sequentially.","We should parallelize and cache dependencies.","Open a ticket and propose changes."]},
+  {"id":"thr_009","messages":["Customers see ‘Something went wrong’ with no retry.","We need better error UX.","Create ticket for friendly error + retry + logging."]},
+  {"id":"thr_010","messages":["Rate limit alerts triggered for external API.","We should implement per-client throttling.","Add Retry-After header.","Create ticket for rate limiting policy."]},
+
+  {"id":"thr_011","messages":["Accessibility audit found missing labels.","Keyboard nav broken on modal.","We need a11y fixes across components.","Create a ticket with checklist."]},
+  {"id":"thr_012","messages":["We need a design doc for a new metadata sync workflow.","Timer-based feels fragile.","Event-driven trigger is better.","Create a ticket: write design doc + spike."]},
+  {"id":"thr_013","messages":["Incident: elevated 503s from downstream.","Circuit breaker might help.","Add fallback + degrade gracefully.","Create ticket with observability requirements."]},
+  {"id":"thr_014","messages":["Security flagged secrets in repo history.","We need rotation and scanning.","Create ticket: rotate keys + add secret scanning in CI."]},
+  {"id":"thr_015","messages":["Product wants a new feature by Friday.","Risky scope.","We should propose phased rollout behind a flag.","Create ticket: phased plan + rollout metrics."]}
+]

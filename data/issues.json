@@ -1,0 +1,120 @@
+[
+  {
+    "id": "ISSUE-0001",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0002",
+    "title": "500 Errors After Deploy",
+    "description": "After the 6pm deploy, the system encountered 500 errors. A rollback fixed the issue. We need to implement a guardrail and an alert to prevent this in the future.",
+    "labels": [
+      "bug",
+      "alert",
+      "enhancement"
+    ]
+  },
+  {
+    "id": "ISSUE-0003",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0004",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0005",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0006",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0007",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0008",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0009",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0010",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0011",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0012",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  },
+  {
+    "id": "ISSUE-0013",
+    "title": "Add guardrail + alert for post-deploy 500s",
+    "description": "Summary: 500 errors observed after the 6pm deploy; rollback fixed.\nImpact: Customer-facing errors.\nAcceptance Criteria:\n- Detect spike in 500s within 5 minutes\n- Alert oncall with rollback suggestion\n",
+    "labels": [
+      "oncall",
+      "reliability"
+    ]
+  }
+]

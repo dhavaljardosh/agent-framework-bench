@@ -1,0 +1,423 @@
+{
+  "summary": {
+    "framework": "microsoft-agent-framework",
+    "mode": "dry",
+    "num_tasks": 20,
+    "success_rate": 1.0,
+    "avg_latency_ms": 0,
+    "p95_latency_ms": 0,
+    "tool_call_accuracy": 1.0
+  },
+  "runs": [
+    {
+      "task_id": "t01_doc_qa_rerenders",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t02_doc_qa_oncall",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t03_doc_qa_retry",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t04_doc_qa_flags",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t05_doc_qa_slo",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t06_thread_ticket_500s",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0004: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_001"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t07_thread_ticket_safari",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0005: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_002"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t08_thread_ticket_dbpool",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0006: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_003"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t09_thread_ticket_bundle",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0007: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_006"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t10_thread_ticket_ci",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0008: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_008"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t11_thread_ticket_errorux",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0009: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_009"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t12_thread_ticket_ratelimit",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0010: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_010"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t13_thread_ticket_a11y",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0011: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_011"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t14_thread_ticket_design",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0012: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_012"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t15_thread_ticket_security",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "Created ISSUE-0013: Add guardrail + alert for post-deploy 500s",
+      "tool_calls": [
+        {
+          "tool": "get_thread",
+          "args": {
+            "thread_id": "thr_014"
+          }
+        },
+        {
+          "tool": "create_issue",
+          "args": {
+            "title": "Add guardrail + alert for post-deploy 500s",
+            "labels": [
+              "oncall",
+              "reliability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t16_doc_qa_observability",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t17_doc_qa_accessibility",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t18_doc_qa_release",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t19_doc_qa_graphql",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    },
+    {
+      "task_id": "t20_doc_qa_postmortem",
+      "mode": "dry",
+      "success": true,
+      "latency_ms": 0,
+      "output": "To reduce unnecessary rerenders: memoize expensive computations and keep prop references stable (avoid inline objects/functions). Citations: doc_001",
+      "tool_calls": [
+        {
+          "tool": "search_docs",
+          "args": {
+            "query": "rerenders",
+            "limit": 3
+          }
+        }
+      ]
+    }
+  ]
+}

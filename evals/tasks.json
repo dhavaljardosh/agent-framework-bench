@@ -1,0 +1,25 @@
+[
+  {"id":"t01_doc_qa_rerenders","type":"doc_qa","input":"How do I avoid unnecessary rerenders in React? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t02_doc_qa_oncall","type":"doc_qa","input":"What are the first steps when latency spikes in production? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t03_doc_qa_retry","type":"doc_qa","input":"What is the recommended retry strategy for dependency calls? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t04_doc_qa_flags","type":"doc_qa","input":"What should a feature flag rollout include? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t05_doc_qa_slo","type":"doc_qa","input":"Explain error budgets and how they affect release velocity. Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+
+  {"id":"t06_thread_ticket_500s","type":"thread_to_ticket","input":"Summarize thread thr_001 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t07_thread_ticket_safari","type":"thread_to_ticket","input":"Summarize thread thr_002 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t08_thread_ticket_dbpool","type":"thread_to_ticket","input":"Summarize thread thr_003 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t09_thread_ticket_bundle","type":"thread_to_ticket","input":"Summarize thread thr_006 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t10_thread_ticket_ci","type":"thread_to_ticket","input":"Summarize thread thr_008 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+
+  {"id":"t11_thread_ticket_errorux","type":"thread_to_ticket","input":"Summarize thread thr_009 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t12_thread_ticket_ratelimit","type":"thread_to_ticket","input":"Summarize thread thr_010 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t13_thread_ticket_a11y","type":"thread_to_ticket","input":"Summarize thread thr_011 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t14_thread_ticket_design","type":"thread_to_ticket","input":"Summarize thread thr_012 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+  {"id":"t15_thread_ticket_security","type":"thread_to_ticket","input":"Summarize thread thr_014 and create a ticket with acceptance criteria.","required_tools":["get_thread","create_issue"]},
+
+  {"id":"t16_doc_qa_observability","type":"doc_qa","input":"What should good logging/observability include? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t17_doc_qa_accessibility","type":"doc_qa","input":"List key accessibility basics we should enforce. Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t18_doc_qa_release","type":"doc_qa","input":"What’s a good release checklist? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t19_doc_qa_graphql","type":"doc_qa","input":"What are GraphQL best practices for avoiding overfetching and breaking changes? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true},
+  {"id":"t20_doc_qa_postmortem","type":"doc_qa","input":"What should a postmortem include? Answer with citations.","required_tools":["search_docs"],"must_cite_ids":true}
+]
